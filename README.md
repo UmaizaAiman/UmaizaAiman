@@ -8,12 +8,7 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Python](https://shields.io)
-![C++](https://shields.io)
-![SQL](https://shields.io)
-![Plotly Dash](https://shields.io)
-![React](https://shields.io)
-![Git](https://shields.io)
+`Python` • `C++` • `SQL` • `Plotly Dash` • `React` • `HTML/CSS` • `JavaScript` • `Git & GitHub`
 
 ---
 
